@@ -1,0 +1,11 @@
+@import './normalize.css';
+@import './fonts.css';
+@import './variables.css';
+@import './globals.css';
+
+@import './components/weather.css';
+@import './components/weather-form.css';
+@import './components/button.css';
+@import './components/weather-info.css';
+
+

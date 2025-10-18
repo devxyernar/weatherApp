@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./weather-api-key.js"></script>
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <div class="weather" data-js-weather>
+        <h1 class="weather__title">Weather App</h1>
+
+        <form class="weather__form" data-js-weather-form>
+            <div class="weather__field field">
+                <label class="field__label" for="input-location">
+                    Search
+                </label>
+                <input 
+                    class="field__input"
+                    id="input-location"
+                    placeholder=" "
+                    autocomplete="off"
+                    data-js-weather-input-location
+                />
+            </div>
+            <button class="button" type="submit">Search</button>
+        </form>
+
+        <div class="weather__info info" data-js-weather-info>
+            <h2 class="info__location" data-js-weather-info-location></h2>
+            <p class="info__temperature" data-js-weather-info-temperature></p>
+            <p class="info__description" data-js-weather-info-description></p>
+        </div>
+    </div> 
+</body>
+</html>

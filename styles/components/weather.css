@@ -1,0 +1,39 @@
+.weather{
+    display: flex;
+    flex-direction: column;
+    row-gap: 24px;
+    width: 100%;
+    max-width: 404px;
+    min-height: 420px;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.12);
+    border: var(--border);
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px), saturate(120%);
+
+}
+
+.weather__title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather__form {
+    display: flex;
+    column-gap: 24px;
+}
+
+.weather__field {
+    width: 100%;
+}
+
+.weather__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-weight: 500;
+}
